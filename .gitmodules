@@ -44,8 +44,8 @@
 	branch = trio
 [submodule "EversenseKit"]
 	path = EversenseKit
-	url = https://github.com/loopandlearn/EversenseKit
-	branch = trio
+	url = https://github.com/bastiaanv/EversenseKit
+	branch = dev
 [submodule "RoundWhiteDiscKit"]
 	path = RoundWhiteDiscKit
 	url = https://github.com/loopandlearn/RoundWhiteDiscKit.git
